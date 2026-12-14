@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#170b3b"/>
+    <stop offset="0.5" stop-color="#4a1f7a"/>
+    <stop offset="0.8" stop-color="#c2458f"/>
+    <stop offset="1" stop-color="#ff9a6b"/>
+  </linearGradient>
+  <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#fff6c8" stop-opacity="0.95"/>
+    <stop offset="0.35" stop-color="#ffe9a0" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#ffe9a0" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff6a8"/>
+    <stop offset="0.5" stop-color="#ffc828"/>
+    <stop offset="1" stop-color="#ff7a00"/>
+  </linearGradient>
+  <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5fd36a"/>
+    <stop offset="1" stop-color="#23853f"/>
+  </linearGradient>
+  <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#7a5a3c"/>
+    <stop offset="1" stop-color="#2b1c12"/>
+  </linearGradient>
+  <linearGradient id="portal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#9ff4ff"/>
+    <stop offset="0.5" stop-color="#3fb8ff"/>
+    <stop offset="1" stop-color="#7a4dff"/>
+  </linearGradient>
+  <radialGradient id="portalIn" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+    <stop offset="0.5" stop-color="#8fe8ff" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="#5a3dff" stop-opacity="0.35"/>
+  </radialGradient>
+  <linearGradient id="blueFire" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#1e5cff"/>
+    <stop offset="0.6" stop-color="#3fb8ff"/>
+    <stop offset="1" stop-color="#a8f6ff"/>
+  </linearGradient>
+  <radialGradient id="fur" cx="0.5" cy="0.4" r="0.6">
+    <stop offset="0" stop-color="#ffcf6a"/>
+    <stop offset="0.7" stop-color="#f0a030"/>
+    <stop offset="1" stop-color="#c8741a"/>
+  </radialGradient>
+  <linearGradient id="wolf" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#5b4a7a"/>
+    <stop offset="1" stop-color="#2a1f3d"/>
+  </linearGradient>
+  <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ff5050"/>
+    <stop offset="0.2" stop-color="#ffa030"/>
+    <stop offset="0.4" stop-color="#ffe63c"/>
+    <stop offset="0.6" stop-color="#5adc64"/>
+    <stop offset="0.8" stop-color="#46a0ff"/>
+    <stop offset="1" stop-color="#965ae6"/>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="14" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="bigGlow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="30" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+    <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity="0.55"/>
+  </filter>
+  <g id="cloud">
+    <ellipse cx="0" cy="0" rx="90" ry="45"/><ellipse cx="-70" cy="15" rx="70" ry="38"/><ellipse cx="75" cy="12" rx="75" ry="40"/><ellipse cx="10" cy="-30" rx="60" ry="40"/>
+  </g>
+</defs>
+
+<!-- céu -->
+<rect width="1920" height="1080" fill="url(#sky)"/>
+<g fill="#ffffff" opacity="0.85">
+  <circle cx="120" cy="90" r="2.5"/><circle cx="380" cy="60" r="2"/><circle cx="610" cy="140" r="2.5"/><circle cx="1190" cy="70" r="2"/>
+  <circle cx="900" cy="40" r="2"/><circle cx="260" cy="230" r="1.8"/><circle cx="740" cy="260" r="1.8"/><circle cx="1480" cy="50" r="2"/>
+  <circle cx="60" cy="330" r="2"/><circle cx="1100" cy="250" r="1.8"/>
+</g>
+<!-- lua cheia -->
+<circle cx="1640" cy="210" r="300" fill="url(#moonGlow)"/>
+<circle cx="1640" cy="210" r="125" fill="#fff4cf"/>
+<circle cx="1600" cy="180" r="20" fill="#efe0b0"/><circle cx="1675" cy="240" r="14" fill="#efe0b0"/><circle cx="1690" cy="165" r="9" fill="#efe0b0"/>
+
+<!-- ilhas flutuando ao longe -->
+<!-- ilha de gelo (esquerda) -->
+<g transform="translate(250,470) scale(0.8)" opacity="0.95">
+  <path d="M-150 0 L 150 0 L 60 130 L 0 170 L -70 120 Z" fill="#5c6c88"/>
+  <path d="M-160 4 Q 0 -20 160 4 L 150 14 Q 0 -6 -150 14 Z" fill="#e8f6ff"/>
+  <path d="M-110 2 L -50 -120 L 0 2 Z" fill="#dff3ff"/><path d="M-50 -120 L -30 -80 L -62 -96 Z" fill="#ffffff"/>
+  <path d="M-10 2 L 50 -150 L 120 2 Z" fill="#c8e8ff"/><path d="M50 -150 L 72 -100 L 34 -112 Z" fill="#ffffff"/>
+</g>
+<!-- ilha de fogo (meio, atrás) -->
+<g transform="translate(1180,420) scale(0.7)" opacity="0.92">
+  <path d="M-160 0 L 160 0 L 70 140 L 0 180 L -80 130 Z" fill="#3a2a2a"/>
+  <path d="M-170 4 Q 0 -16 170 4 L 160 16 Q 0 -4 -160 16 Z" fill="#5a3a32"/>
+  <path d="M-120 4 L -20 -160 L 30 -160 L 130 4 Z" fill="#4a3530"/>
+  <path d="M-20 -160 L 30 -160 L 18 -120 L -8 -120 Z" fill="#ff7a20" filter="url(#glow)"/>
+  <path d="M5 -140 Q 20 -60 -10 4" stroke="#ff6a10" stroke-width="10" fill="none" filter="url(#glow)"/>
+  <circle cx="0" cy="-200" r="30" fill="#ff9a40" opacity="0.6" filter="url(#glow)"/>
+</g>
+<!-- reino das nuvens (alto, esquerda do centro) -->
+<g transform="translate(560,420) scale(0.6)">
+  <g fill="#ffffff" opacity="0.95"><use href="#cloud"/><use href="#cloud" transform="translate(150,10) scale(0.8)"/><use href="#cloud" transform="translate(-140,20) scale(0.7)"/></g>
+  <path d="M-150 -10 A 150 150 0 0 1 150 -10" stroke="url(#rainbow)" stroke-width="22" fill="none" opacity="0.9" transform="translate(0,-30)"/>
+  <!-- balão -->
+  <ellipse cx="190" cy="-150" rx="38" ry="46" fill="#ff5a5a"/><path d="M168 -112 L 212 -112 L 200 -92 L 180 -92 Z" fill="#c8a060"/>
+</g>
+
+<!-- mar de nuvens embaixo -->
+<g fill="#ffffff" opacity="0.92">
+  <use href="#cloud" transform="translate(80,1040) scale(1.8)"/>
+  <use href="#cloud" transform="translate(420,1060) scale(1.6)"/>
+  <use href="#cloud" transform="translate(760,1050) scale(1.9)"/>
+  <use href="#cloud" transform="translate(1120,1065) scale(1.7)"/>
+  <use href="#cloud" transform="translate(1480,1045) scale(1.9)"/>
+  <use href="#cloud" transform="translate(1840,1060) scale(1.7)"/>
+</g>
+<g fill="#ffe0f0" opacity="0.6">
+  <use href="#cloud" transform="translate(250,990) scale(1.3)"/>
+  <use href="#cloud" transform="translate(1000,1000) scale(1.2)"/>
+  <use href="#cloud" transform="translate(1650,990) scale(1.3)"/>
+</g>
+
+<!-- LOBISOMEM GIGANTE (direita) -->
+<g transform="translate(1580,770) scale(0.88)">
+  <!-- aura de mutações -->
+  <ellipse cx="0" cy="-40" rx="330" ry="360" fill="none" stroke="url(#rainbow)" stroke-width="26" opacity="0.75" filter="url(#bigGlow)"/>
+  <g filter="url(#shadow)">
+    <!-- corpo -->
+    <path d="M-230 330 C -260 120, -200 -60, -110 -110 L 110 -110 C 200 -60, 260 120, 230 330 Z" fill="url(#wolf)"/>
+    <!-- peito claro -->
+    <path d="M-90 330 C -110 180, -70 40, 0 20 C 70 40, 110 180, 90 330 Z" fill="#8a7aa6"/>
+    <!-- braços e garras -->
+    <path d="M-210 20 C -310 80, -330 200, -300 260" stroke="#3b2d55" stroke-width="70" fill="none" stroke-linecap="round"/>
+    <path d="M210 20 C 310 80, 330 200, 300 260" stroke="#3b2d55" stroke-width="70" fill="none" stroke-linecap="round"/>
+    <g fill="#f4f0ff">
+      <path d="M-330 270 l -10 50 l 26 -36 Z"/><path d="M-302 285 l -2 52 l 20 -40 Z"/><path d="M-274 280 l 8 48 l 10 -44 Z"/>
+      <path d="M330 270 l 10 50 l -26 -36 Z"/><path d="M302 285 l 2 52 l -20 -40 Z"/><path d="M274 280 l -8 48 l -10 -44 Z"/>
+    </g>
+    <!-- cabeça -->
+    <path d="M-150 -150 C -170 -260, -100 -330, 0 -330 C 100 -330, 170 -260, 150 -150 C 120 -90, -120 -90, -150 -150 Z" fill="url(#wolf)"/>
+    <!-- orelhas -->
+    <path d="M-140 -260 L -175 -420 L -70 -310 Z" fill="#3b2d55"/><path d="M-140 -275 L -158 -380 L -95 -312 Z" fill="#c26aa0"/>
+    <path d="M140 -260 L 175 -420 L 70 -310 Z" fill="#3b2d55"/><path d="M140 -275 L 158 -380 L 95 -312 Z" fill="#c26aa0"/>
+    <!-- focinho -->
+    <path d="M-75 -190 C -70 -120, 70 -120, 75 -190 C 60 -230, -60 -230, -75 -190 Z" fill="#8a7aa6"/>
+    <ellipse cx="0" cy="-212" rx="26" ry="18" fill="#1a1024"/>
+    <!-- boca com presas -->
+    <path d="M-60 -160 Q 0 -110 60 -160 Q 0 -135 -60 -160 Z" fill="#5a1020"/>
+    <path d="M-44 -156 l 10 26 l 10 -22 Z M44 -156 l -10 26 l -10 -22 Z" fill="#ffffff"/>
+    <!-- olhos brilhando -->
+    <g filter="url(#glow)">
+      <path d="M-105 -250 L -40 -232 L -60 -212 L -100 -224 Z" fill="#ffe23c"/>
+      <path d="M105 -250 L 40 -232 L 60 -212 L 100 -224 Z" fill="#ffe23c"/>
+    </g>
+    <circle cx="-70" cy="-228" r="7" fill="#7a1010"/><circle cx="70" cy="-228" r="7" fill="#7a1010"/>
+  </g>
+  <!-- faíscas de mutação -->
+  <g filter="url(#glow)">
+    <circle cx="-260" cy="-160" r="12" fill="#ffd23c"/><circle cx="270" cy="-120" r="10" fill="#9ff4ff"/>
+    <circle cx="-300" cy="80" r="9" fill="#ff6a20"/><circle cx="300" cy="40" r="12" fill="#ff8ae0"/>
+    <circle cx="-200" cy="-300" r="8" fill="#9ff4ff"/><circle cx="210" cy="-320" r="9" fill="#ffd23c"/>
+  </g>
+</g>
+<!-- barra de vida do chefão -->
+<g transform="translate(1580,360)" filter="url(#shadow)">
+  <rect x="-230" y="-34" width="460" height="64" rx="18" fill="#1a1420" stroke="#ffffff" stroke-width="5"/>
+  <rect x="-222" y="-26" width="330" height="48" rx="13" fill="#ff3c3c"/>
+  <text x="0" y="12" text-anchor="middle" font-family="Archivo Black" font-size="30" fill="#ffffff" stroke="#000" stroke-width="5" paint-order="stroke">LOBISOMEM GIGANTE</text>
+</g>
+
+<!-- ILHA DO CENTRO com o PORTAL -->
+<g transform="translate(860,760)">
+  <!-- parte de baixo (pedra flutuando) -->
+  <path d="M-420 0 L 420 0 L 300 130 L 160 210 L 0 260 L -150 205 L -300 120 Z" fill="url(#rock)" filter="url(#shadow)"/>
+  <path d="M-250 80 L -200 180 M120 120 L 90 230 M -40 140 L -20 240" stroke="#1d130c" stroke-width="6" opacity="0.6"/>
+  <!-- grama -->
+  <path d="M-440 6 Q 0 -60 440 6 L 420 30 Q 0 -30 -420 30 Z" fill="url(#grass)"/>
+  <!-- caminho de pedra -->
+  <path d="M-40 18 L 40 18 L 20 -20 L -20 -20 Z" fill="#b9b2a8"/>
+  <!-- portal -->
+  <g transform="translate(0,-170)">
+    <circle cx="0" cy="0" r="150" fill="url(#portalIn)" filter="url(#glow)"/>
+    <circle cx="0" cy="0" r="150" fill="none" stroke="url(#portal)" stroke-width="32" filter="url(#glow)"/>
+    <circle cx="0" cy="0" r="150" fill="none" stroke="#e8fdff" stroke-width="7"/>
+    <path d="M-60 -30 Q 0 -80 60 -30 Q 20 10 -10 -10 Q -40 -20 -60 -30 Z" fill="#ffffff" opacity="0.5"/>
+    <path d="M-80 40 Q 0 0 70 50" stroke="#ffffff" stroke-width="8" fill="none" opacity="0.5"/>
+  </g>
+  <rect x="-170" y="-14" width="340" height="22" rx="8" fill="#8a8178"/>
+  <!-- palmeiras -->
+  <g transform="translate(-330,-10)">
+    <path d="M0 0 Q 10 -80 -10 -150" stroke="#8a5a32" stroke-width="16" fill="none"/>
+    <g fill="#3fbf5a"><ellipse cx="-50" cy="-160" rx="60" ry="16" transform="rotate(-20 -50 -160)"/><ellipse cx="40" cy="-165" rx="60" ry="16" transform="rotate(25 40 -165)"/><ellipse cx="-10" cy="-185" rx="16" ry="50"/></g>
+  </g>
+  <g transform="translate(340,-8)">
+    <path d="M0 0 Q -10 -70 8 -130" stroke="#8a5a32" stroke-width="14" fill="none"/>
+    <g fill="#3fbf5a"><ellipse cx="-40" cy="-140" rx="55" ry="14" transform="rotate(-25 -40 -140)"/><ellipse cx="48" cy="-140" rx="55" ry="14" transform="rotate(20 48 -140)"/><ellipse cx="8" cy="-162" rx="14" ry="44"/></g>
+  </g>
+</g>
+
+<!-- BOITATÁ (serpente de fogo azul) circulando -->
+<g filter="url(#glow)">
+  <path d="M120 900 C 60 700, 140 560, 300 560 C 470 560, 520 700, 430 760" stroke="url(#blueFire)" stroke-width="40" fill="none" stroke-linecap="round"/>
+  <path d="M120 900 C 60 700, 140 560, 300 560 C 470 560, 520 700, 430 760" stroke="#d8fdff" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <ellipse cx="420" cy="770" rx="48" ry="32" fill="url(#blueFire)" transform="rotate(-30 420 770)"/>
+</g>
+<circle cx="410" cy="758" r="8" fill="#fff59a"/><circle cx="432" cy="768" r="7" fill="#fff59a"/>
+
+<!-- ONÇA mascote (frente, esquerda) -->
+<g transform="translate(300,860) scale(1.05)" filter="url(#shadow)">
+  <circle cx="-88" cy="-92" r="34" fill="#c8741a"/><circle cx="88" cy="-92" r="34" fill="#c8741a"/>
+  <circle cx="-88" cy="-92" r="18" fill="#3a1e0a"/><circle cx="88" cy="-92" r="18" fill="#3a1e0a"/>
+  <ellipse cx="0" cy="0" rx="122" ry="112" fill="url(#fur)"/>
+  <g fill="none" stroke="#3a1e0a" stroke-width="7" stroke-linecap="round">
+    <path d="M-30 -86 a 12 10 0 1 0 22 2"/><path d="M14 -90 a 12 10 0 1 0 22 4"/>
+    <path d="M-88 -30 a 12 12 0 1 0 18 14"/><path d="M78 -38 a 12 12 0 1 0 14 18"/>
+  </g>
+  <ellipse cx="0" cy="44" rx="66" ry="50" fill="#fff1d6"/>
+  <ellipse cx="-44" cy="-14" rx="26" ry="22" fill="#fff"/><ellipse cx="44" cy="-14" rx="26" ry="22" fill="#fff"/>
+  <ellipse cx="-44" cy="-14" rx="16" ry="18" fill="#7bd35a"/><ellipse cx="44" cy="-14" rx="16" ry="18" fill="#7bd35a"/>
+  <ellipse cx="-44" cy="-14" rx="6" ry="14" fill="#10200a"/><ellipse cx="44" cy="-14" rx="6" ry="14" fill="#10200a"/>
+  <circle cx="-38" cy="-22" r="4.5" fill="#fff"/><circle cx="50" cy="-22" r="4.5" fill="#fff"/>
+  <path d="M-74 -42 L -20 -32" stroke="#3a1e0a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M74 -42 L 20 -32" stroke="#3a1e0a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M-20 18 L 20 18 L 0 38 Z" fill="#c2455a" stroke="#3a1e0a" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M0 38 L 0 50 M0 50 q -18 16 -34 4 M0 50 q 18 16 34 4" stroke="#3a1e0a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M-16 58 l 6 14 l 6 -12 Z M16 58 l -6 14 l -6 -12 Z" fill="#fff"/>
+</g>
+
+<!-- TÍTULO -->
+<g text-anchor="middle" font-family="Anton" filter="url(#shadow)">
+  <text x="960" y="200" font-size="165" fill="none" stroke="#3a1600" stroke-width="24" stroke-linejoin="round" letter-spacing="4">AMAZÔNIA SECRETA</text>
+  <text x="960" y="200" font-size="165" fill="url(#gold)" letter-spacing="4">AMAZÔNIA SECRETA</text>
+</g>
+<!-- faixa -->
+<g filter="url(#shadow)">
+  <rect x="470" y="232" width="980" height="78" rx="39" fill="#d6247a" stroke="#ffffff" stroke-width="5"/>
+</g>
+<text x="960" y="286" text-anchor="middle" font-family="Archivo Black" font-size="38" fill="#ffffff" letter-spacing="2">CAPTURE LENDAS • 8 ILHAS • ARENA PVP</text>
+
+<!-- selo NOVO -->
+<g transform="translate(860,995) rotate(-4)" filter="url(#shadow)">
+  <rect x="-360" y="-46" width="720" height="92" rx="16" fill="#ffd23c" stroke="#3a1600" stroke-width="6"/>
+  <text x="0" y="16" text-anchor="middle" font-family="Archivo Black" font-size="42" fill="#3a1600">NOVO: REINO DAS NUVENS</text>
+</g>
+</svg>
